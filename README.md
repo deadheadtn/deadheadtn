@@ -1,7 +1,11 @@
+<p align="center">
+  <img src="assets/banner.jpg" alt="Nejmeddine Khechine — Security & AI Systems" width="100%" />
+</p>
+
 # Nejmeddine Khechine
 
 **Security Engineer • AI & Quantitative Systems Builder**
-Tunis · [nejmeddine.khechine.tn](https://nejmeddine.khechine.tn/)
+Tunis · [deadhead.blog](https://deadhead.blog) · [nejmeddine.khechine.tn](https://nejmeddine.khechine.tn/)
 
 ---
 
