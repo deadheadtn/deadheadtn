@@ -4,14 +4,14 @@
 
 # Nejmeddine Khechine
 
-**Security Engineer • AI & Quantitative Systems Builder**
-Tunis · [deadhead.blog](https://deadhead.blog) · [nejmeddine.khechine.tn](https://nejmeddine.khechine.tn/)
+**Cloud Security Engineer • AI & Quantitative Systems Builder**
+Paris · [deadhead.blog](https://deadhead.blog) · [nejmeddine.khechine.tn](https://nejmeddine.khechine.tn/)
 
 ---
 
 ### Focus Areas
 
-- **Application & Smart Contract Security** — AI-assisted static & dynamic auditing pipelines, DeFi vulnerability research, and smart contract security review benchmarks.
+- **Cloud, Application & Smart Contract Security** — AI-assisted static & dynamic auditing pipelines, DeFi vulnerability research, and smart contract security review benchmarks.
 - **Quantitative Trading & AI Tooling** — MCP market-data servers, multi-asset execution loops, backtesting engines, and telemetry control planes.
 - **Procedural 3D & Creative Automation** — Deterministic Three.js + Rapier3D physics video factories with headless capture and automated feedback loops.
 - **Database Telemetry & Systems** — Multi-database query sniffing, Elasticsearch log pipelines, and ML threat classification.
